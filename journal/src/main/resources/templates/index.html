@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>SportShop — Главная</title>
+    <style>
+        body {
+            font-family: "Segoe UI", sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #1976d2;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 24px;
+            font-weight: 600;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        main {
+            max-width: 800px;
+            margin: 50px auto;
+            text-align: center;
+        }
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .nav-links a {
+            display: inline-block;
+            background: #1976d2;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        .nav-links a:hover {
+            background: #125ea8;
+        }
+    </style>
+</head>
+<body>
+<header>
+    🏋️‍♂️ SportShop — интернет-магазин спортивных товаров
+</header>
+<main>
+    <h2>Добро пожаловать!</h2>
+    <p>Выберите раздел:</p>
+    <div class="nav-links">
+        <a th:href="@{/products}">Товары</a>
+        <a th:href="@{/categories}">Категории</a>
+        <a th:href="@{/orders}">Заказы</a>
+    </div>
+</main>
+</body>
+</html>
